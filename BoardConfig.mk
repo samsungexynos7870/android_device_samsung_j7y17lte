@@ -18,6 +18,11 @@ DEVICE_PATH := device/samsung/j7y17lte
 # Audio
 BOARD_USE_TFA_AMP := true
 
+# build fixes
+BUILD_BROKEN_CLANG_PROPERTY := true
+BUILD_BROKEN_CLANG_CFLAGS := true
+BUILD_BROKEN_CLANG_ASFLAGS := true
+
 # Assert
 TARGET_OTA_ASSERT_DEVICE := j7y17lte,j7y17ltexx,j7y17ltextc
 
@@ -34,12 +39,21 @@ TARGET_KERNEL_CONFIG := exynos7870-j7y17lte_defconfig
 # HIDL
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/manifest.xml
 
+# misc
+BUILD_BROKEN_VINTF_PRODUCT_COPY_FILES := true
+
 # Init
 TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):libinit_j7y17lte
 TARGET_RECOVERY_DEVICE_MODULES := libinit_j7y17lte
 
 # Releasetools
 TARGET_RELEASETOOLS_EXTENSIONS := $(DEVICE_PATH)/releasetools
+
+# A/B
+AB_OTA_UPDATER := false
+
+## USB
+$(call soong_config_set,samsungUsbGadgetVars,gadget_name,13600000.dwc3)
 
 # Shims
 TARGET_LD_SHIM_LIBS += \
