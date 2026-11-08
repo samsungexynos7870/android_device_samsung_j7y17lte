@@ -29,7 +29,18 @@ $(call inherit-product, vendor/aosp/common.mk)
 PRODUCT_DEVICE := j7y17lte
 PRODUCT_NAME := aosp_j7y17lte
 PRODUCT_BRAND := samsung
+PRODUCT_MODEL := SM-J730F
 PRODUCT_MANUFACTURER := samsung
+
+BUILD_FINGERPRINT := "samsung/j7y17ltexx/j7y17lte:9/PPR1.180610.011/J730FXXU6CSK6:user/release-keys"
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceProduct=j7y17ltexx \
+    BuildDesc="j7y17ltexx-user 9 PPR1.180610.011 J730FXXU6CSK6 release-keys"
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.build.PDA=J730FXXU6CSK6 \
+    ro.build.fingerprint=samsung/j7y17ltexx/j7y17lte:9/PPR1.180610.011/J730FXXU6CSK6:user/release-keys
 
 TARGET_VENDOR := samsung
 
