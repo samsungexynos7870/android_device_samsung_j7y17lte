@@ -81,6 +81,10 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 # Sepolicy
 BOARD_SEPOLICY_DIRS := $(DEVICE_PATH)/sepolicy
 
+# Samsung's fingerprint/bauth vendor blobs fail the strict prebuilt ELF checks
+# (missing DT_NEEDED entries and unresolved libgcc helpers); skip that validation.
+BUILD_BROKEN_PREBUILT_ELF_FILES := true
+
 # inherit from common
 -include device/samsung/universal7870-common/BoardConfigCommon.mk
 
