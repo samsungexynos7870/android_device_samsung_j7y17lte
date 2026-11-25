@@ -111,4 +111,7 @@ PRODUCT_PACKAGES += \
 # Inherit from common
 $(call inherit-product, device/samsung/universal7870-common/device-common.mk)
 
+# Touch
+PRODUCT_PACKAGES += vendor.lineage.touch-service.j7y17lte
+
 $(call inherit-product-if-exists, vendor/samsung/j7y17lte/j7y17lte-vendor.mk)
