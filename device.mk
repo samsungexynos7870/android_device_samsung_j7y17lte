@@ -45,7 +45,7 @@ PRODUCT_AAPT_PREBUILT_DPI := xxhdpi xhdpi hdpi
 
 # Bluetooth
 $(call soong_config_set,brcm_libbt,bdroid_buildcfg_include_dir,$(DEVICE_PATH)/bluetooth)
-$(call soong_config_set,brcm_libbt,custom_bt_config,//$(DEVICE_PATH):vnd_j5y17lte.txt)
+$(call soong_config_set,brcm_libbt,custom_bt_config,//$(DEVICE_PATH):vnd_j7y17lte.txt)
 
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-impl.7870 \

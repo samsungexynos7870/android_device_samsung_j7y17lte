@@ -5,6 +5,6 @@
 //
 
 filegroup {
-    name: "vnd_j5y17lte.txt",
+    name: "vnd_j7y17lte.txt",
     srcs: ["libbt_vndcfg.txt"],
 }
